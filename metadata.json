@@ -1,0 +1,6 @@
+{
+  "name": "Tower of Hanoi Recursion Lab",
+  "description": "An interactive game and complete educational visualization tool for teaching recursion and recursive algorithms using the Tower of Hanoi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
